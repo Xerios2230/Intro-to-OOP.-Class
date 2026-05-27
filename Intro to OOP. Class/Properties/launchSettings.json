@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Intro to OOP. Class": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
